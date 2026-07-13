@@ -4,14 +4,6 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-Framework-blue?style=for-the-badge&logo=typescript)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 
-## 👨‍💻 Author
-
-Marco Adán Vera Zboralski  
-Senior QA Automation Engineer
-
-[LinkedIn](https://www.linkedin.com/in/marco-adan-vera/)
-
----
 
 ## 💡 Overview
 
@@ -281,15 +273,4 @@ Contributions are welcome! This project is intended to grow with additional real
 - 🌐 Designed to simulate real-world automation scenarios
 - 📚 Follows testing best practices and design patterns
 
----
 
-## 📄 License
-
-This project is open source and available under the MIT License.
-
----
-
-## 📞 Contact
-
-**Marco Adán Vera Zboralski**
-🔗 [LinkedIn](https://www.linkedin.com/in/marco-adan-vera/)
